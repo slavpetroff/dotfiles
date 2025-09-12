@@ -77,7 +77,7 @@
         "workbench.files.action.focusFilesExplorer"
       ]
     },
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !sideBarFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !sideBarFocus"
   },
   {
     "key": "space e",
@@ -92,25 +92,25 @@
   },
   {
     "key": "space e",
-    "when": "vim.mode != 'Insert' && editorTextFocus && foldersViewVisible && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed",
+    "when": "vim.mode != 'Insert' && editorTextFocus && foldersViewVisible && !inputFocus",
     "command": "workbench.action.toggleSidebarVisibility"
   },
   {
     "key": "space h",
     "command": "workbench.action.splitEditor",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space v",
     "command": "workbench.action.splitEditorDown",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   // Coding
   {
     "key": "space c a",
     "test": "",
     "command": "editor.action.codeAction",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "shift-k",
@@ -130,22 +130,22 @@
   {
     "key": "space c r",
     "command": "editor.action.rename",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space c s",
     "command": "workbench.action.gotoSymbol",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space w",
     "command": "workbench.action.closeActiveEditor",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space shift+w",
     "command": "workbench.action.closeOtherEditors",
-    "when": "(vim.mode != 'Insert' && editorTextFocus) || (!inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed)"
+    "when": "(vim.mode != 'Insert' && editorTextFocus) || (!inputFocus && !terminalFocus)"
   },
   {
     "command": "workbench.action.showCommands",
@@ -155,27 +155,27 @@
   {
     "key": "space g d",
     "command": "editor.action.revealDefinition",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space g r",
     "command": "editor.action.goToReferences",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space g i",
     "command": "editor.action.goToImplementation",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space s g",
     "command": "workbench.action.findInFiles",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space g g",
     "command": "runCommands",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)",
     "args": {
       "commands": [
         "workbench.view.scm",
@@ -250,73 +250,73 @@
   {
     "key": "space d a",
     "command": "workbench.action.debug.selectandstart",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && debuggersAvailable && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && debuggersAvailable"
   },
   {
     "key": "space d t",
     "command": "workbench.action.debug.stop",
-    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && !focusedSessionIsAttached && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && !focusedSessionIsAttached && !inputFocus"
   },
   {
     "key": "space d o",
     "command": "workbench.action.debug.stepOver",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped'"
   },
   {
     "key": "space d b",
     "command": "editor.debug.action.toggleBreakpoint",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space d a",
     "command": "workbench.action.debug.showLoadedScripts",
-    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && debugState == 'stopped' && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && debugState == 'stopped' && !inputFocus"
   },
   {
     "key": "space d c",
     "command": "workbench.action.debug.continue",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped'"
   },
   // Test Explorer shortcuts - REPLACE YOUR EXISTING ONES
   {
     "key": "space t e",
     "command": "workbench.view.testing.focus",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space t r",
     "command": "testing.runAll",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space t f",
     "command": "testing.runCurrentFile",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space t c",
     "command": "testing.runAtCursor",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space t s",
     "command": "testing.cancelRun",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space t d",
     "command": "testing.debugAtCursor",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space t l",
     "command": "testing.reRunLastRun",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   // Git
   {
     "key": "space g g",
     "command": "workbench.view.scm",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   }
 ]
