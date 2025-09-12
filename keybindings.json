@@ -3,12 +3,12 @@
   {
     "key": "space g b",
     "command": "workbench.action.navigateBack",
-    "when": "canNavigateBack && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "canNavigateBack && !inputFocus"
   },
   {
     "key": "space g f",
     "command": "-workbench.action.navigateForward",
-    "when": "canNavigateForward && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
+    "when": "canNavigateForward && !inputFocus"
   },
   {
     "key": "f1",
@@ -108,9 +108,7 @@
   // Coding
   {
     "key": "space c a",
-    "args": {
-      "kind": "source.organize"
-    },
+    "test": "",
     "command": "editor.action.codeAction",
     "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !terminalFocus && !findInputFocussed && !searchInputBoxFocus && !replaceInputFocussed"
   },
