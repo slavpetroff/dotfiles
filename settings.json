@@ -1,0 +1,400 @@
+{
+  "workbench.iconTheme": "moxer-icons",
+  "editor.lineHeight": 24,
+  "window.zoomLevel": 1.5,
+  "explorer.decorations.badges": false,
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  // Vim
+  "vim.overrideCopy": false,
+  "vim.useSystemClipboard": false,
+  "vim.useCtrlKeys": true,
+  "vim.visualstar": true,
+  "vim.hlsearch": true,
+  "vim.leader": "<space>",
+  "vim.handleKeys": {
+    "<C-a>": false,
+    "<C-f>": false
+  },
+  "vim.enableNeovim": false,
+  "vim.disableExtensionIn": [
+    "terminal",
+    "chatInput",
+    "search",
+    "findWidget",
+    "quickOpen"
+  ],
+  // Old vim extension settings removed - now using vscode-neovim
+  // Editor
+  "editor.minimap.enabled": false,
+  "editor.lineNumbers": "relative",
+  "editor.multiCursorModifier": "ctrl",
+  "editor.formatOnSave": true,
+  "editor.fontSize": 16,
+  "editor.fontLigatures": true,
+  "editor.cursorStyle": "line",
+  "editor.cursorBlinking": "smooth",
+  "editor.foldingStrategy": "indentation",
+  "editor.formatOnPaste": true,
+  // Misc
+  "files.autoSave": "onFocusChange",
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    ".vscode": true,
+    "**/*,pyc": true
+  },
+  "keyboard.dispatch": "keyCode",
+  "explorer.confirmDragAndDrop": false,
+  // Terminal
+  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  // "terminal.external.osxExec": "iTerm.app",
+  //"terminal.integrated.fontFamily": "'FiraMono Nerd Font Mono'",
+  "terminal.integrated.fontFamily": "Hack Nerd Font Mono",
+  "terminal.integrated.fontWeightBold": "normal",
+  "explorer.confirmDelete": false,
+  "terminal.explorerKind": "external",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.tabCompletion": "on",
+  "editor.suggest.localityBonus": true,
+  "yaml.schemas": {
+    "file:///Users/slavpetroff/.vscode/extensions/atlassian.atlascode-3.0.10/resources/schemas/pipelines-schema.json": "bitbucket-pipelines.yml"
+  },
+  "redhat.telemetry.enabled": true,
+  "security.promptForLocalFileProtocolHandling": false,
+  "workbench.editor.mouseBackForwardToNavigate": true,
+  "workbench.tree.indent": 20,
+  "workbench.tree.renderIndentGuides": "always",
+  "pre-commit-helper.runOnSave": "all hooks",
+  "[python]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+    },
+    "editor.defaultFormatter": "charliermarsh.ruff",
+  },
+  "ruff.configuration": {
+    "unsafe-fixes": true,
+  },
+  "ruff.configurationPreference": "filesystemFirst",
+  "ruff.organizeImports": true,
+  "ruff.fixAll": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.semanticHighlighting.enabled": true,
+  "colormate.darkTheme.lighting": 75,
+  "python.analysis.autoImportCompletions": true,
+  // DISABLE FOR BETTER PERFORMANCE
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "breadcrumbs.enabled": true,
+  "editor.renderWhitespace": "none",
+  "pylint.args": [
+    "--disable=missing-class-docstring",
+    "--disable=missing-function-docstring",
+    "--disable=missing-module-docstring",
+    "--disable=fixme",
+    "--disable=logging-fstring-interpolation",
+    "load-plugins=pylint_django"
+  ],
+  "vim.camelCaseMotion.enable": true,
+  "vim.easymotion": true,
+  "vim.vimrc.enable": false,
+  "vim.highlightedyank.enable": true,
+  // "vim.vimrc.path": "/Users/slavpetroff/.vimrcve",
+  "python.envFile": "${workspaceFolder}/.env",
+  "workbench.colorTheme": "Aura Soft Dark",
+  "terminal.integrated.gpuAcceleration": "off",
+  "debug.inlineValues": "on",
+  "cSpell.userWords": [
+    "adbc",
+    "aioboto",
+    "aiobotocore",
+    "aiologger",
+    "aiosqlite",
+    "alru",
+    "amqp",
+    "anext",
+    "anyio",
+    "arequest",
+    "asgi",
+    "asyncpg",
+    "atlascode",
+    "authlib",
+    "autouse",
+    "Behaviour",
+    "COOLDOWN",
+    "curr",
+    "DAHEAD",
+    "dataframe",
+    "dbmigrations",
+    "dbname",
+    "deepdiff",
+    "Diskcache",
+    "dramatiq",
+    "drivername",
+    "DTUT",
+    "Exclam",
+    "fastapi",
+    "faststream",
+    "FSDB",
+    "fstring",
+    "Gasoil",
+    "HOSTNAMES",
+    "httpjson",
+    "httpx",
+    "Huntorf",
+    "iloc",
+    "Instrumentator",
+    "Instrumentor",
+    "Intraday",
+    "ipspace",
+    "jwks",
+    "levelname",
+    "MSAL",
+    "mypy",
+    "netappapi",
+    "netappapimocks",
+    "netappapiproto",
+    "nfscontroller",
+    "nfscontrollermocks",
+    "nfscontrollerproto",
+    "objectstorage",
+    "ondelete",
+    "openapi",
+    "opentelemetry",
+    "ORJSON",
+    "ormar",
+    "otelsql",
+    "peekable",
+    "periodiq",
+    "PMAX",
+    "pmin",
+    "pppm",
+    "preprocess",
+    "proto",
+    "protobuf",
+    "psql",
+    "psycopg",
+    "pubkeyobj",
+    "pydantic",
+    "pylint",
+    "pysftp",
+    "pytest",
+    "RABBITMQ",
+    "Redispatch",
+    "rediss",
+    "redoc",
+    "ruleset",
+    "schwarz",
+    "schwarzit",
+    "selectin",
+    "semconv",
+    "sessionmanager",
+    "signum",
+    "Skuscraper",
+    "snas",
+    "SQLALCHEMY",
+    "sqlx",
+    "sslmode",
+    "stackit",
+    "starlette",
+    "stmts",
+    "storagegrid",
+    "stringifiable",
+    "tennet",
+    "timestamppb",
+    "timestamptz",
+    "Traceparent",
+    "Uniper",
+    "Uvicorn",
+    "webserver"
+  ],
+  "workbench.localHistory.maxFileSize": 512,
+  "terminal.integrated.experimentalInlineChat": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  "python.testing.pytestEnabled": true,
+  // Controls if the cursor should be hidden in the overview ruler.
+  "editor.hideCursorInOverviewRuler": false,
+  // Controls if a border should be drawn around the overview ruler.
+  "editor.overviewRulerBorder": true,
+  "editor.rulers": [
+    {
+      "column": 100,
+      "color": "#3a3b3c"
+    },
+    {
+      "column": 120,
+      "color": "#5a5a5a"
+    },
+  ],
+  "git.autofetch": true,
+  "hediet.vscode-drawio.resizeImages": null,
+  "git.openRepositoryInParentFolders": "never",
+  "editor.dragAndDrop": false,
+  "database-client.showUser": true,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "github.copilot.preferredAccount": "slavpetroff",
+  "debugpy.debugJustMyCode": false,
+  "go.formatTool": "goimports",
+  "editor.tokenColorCustomizations": {
+    "[Dracula]": {
+      "textMateRules": [
+        {
+          "scope": "source.go",
+          "settings": {
+            "foreground": "#6dd8ce"
+          }
+        }
+      ]
+    }
+  },
+  "go.inlayHints.parameterNames": false,
+  "go.inlayHints.compositeLiteralFields": true,
+  "gopls": {
+    "ui.semanticTokens": true,
+    "completeUnimported": true,
+  },
+  "editor.codeActionsOnSave": {
+    "source.organizeLinkDefinitions": "always",
+    "source.fixAll": "always",
+    "source.organizeImports": "always",
+    "source.organize": "always"
+  },
+  "go.toolsManagement.autoUpdate": true,
+  "debug.console.fontSize": 15,
+  "editor.inlineSuggest.suppressSuggestions": true,
+  "cody.commandCodeLenses": true,
+  "go.testFlags": [
+    "-count=1"
+  ],
+  "accessibility.underlineLinks": true,
+  "[go]": {
+    "editor.formatOnSave": true
+  },
+  "go.lintTool": "golangci-lint",
+  "go.lintFlags": [
+    "--config=${workspaceFolder}/.golangci.yml"
+  ],
+  "security.workspace.trust.untrustedFiles": "open",
+  "github.copilot.chat.localeOverride": "en",
+  "evenBetterToml.semanticTokens": true,
+  "semantic-highlighting.highlightGlobals": true,
+  "python.analysis.experimentalserver": true,
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+  "python.analysis.diagnosticMode": "workspace",
+  "python.analysis.typeCheckingMode": "basic",
+  "terminal.external.osxExec": "Warp.app",
+  "cody.autocomplete.formatOnAccept": true,
+  "testing.automaticallyOpenPeekView": "never",
+  "python.testing.unittestEnabled": false,
+  "python.analysis.inlayHints.pytestParameters": true,
+  "editor.bracketPairColorization.enabled": true,
+  "makefile.configureOnOpen": true,
+  "cody.autocomplete.enabled": true,
+  "debug.allowBreakpointsEverywhere": true,
+  "workbench.sideBar.location": "right",
+  "window.titleBarStyle": "native",
+  "merge-conflict.autoNavigateNextConflict.enabled": true,
+  "vs-kubernetes": {
+    "vscode-kubernetes.minikube-path-mac": "/Users/slavpetroff/.vs-kubernetes/tools/minikube/darwin-arm64/minikube",
+    "vscode-kubernetes.helm-path-mac": "/Users/slavpetroff/.vs-kubernetes/tools/helm/darwin-arm64/helm",
+    "vscode-kubernetes.kubectl-path-mac": "/Users/slavpetroff/.vs-kubernetes/tools/kubectl/kubectl",
+    "vs-kubernetes.crd-code-completion": "enabled",
+    "vscode-kubernetes.kubectl-path-linux": "/root/.local/state/vs-kubernetes/tools/kubectl/kubectl",
+    "vscode-kubernetes.helm-path-linux": "/root/.local/state/vs-kubernetes/tools/helm/linux-arm64/helm",
+    "vscode-kubernetes.minikube-path-linux": "/root/.local/state/vs-kubernetes/tools/minikube/linux-arm64/minikube"
+  },
+  "vim.sneak": true,
+  "vim.sneakReplacesF": true,
+  "vim.foldfix": true,
+  "settingsSync.ignoredSettings": [
+    "vim.vimrc.path"
+  ],
+  "application.shellEnvironmentResolutionTimeout": 60,
+  // "workspace-terminals.switchTerminal": "fromWorkspaceTerminals",
+  // "vim.handleKeys": {
+  //   "<C-o>": false
+  // },
+  "githubPullRequests.pullBranch": "never",
+  "terminal.integrated.fontLigatures": true,
+  // Disable chord keybindings in terminal to prevent space key issues
+  "terminal.integrated.allowChords": false,
+  // VSCode-Neovim Configuration
+  "vscode-neovim.neovimExecutablePaths.osx": "/opt/homebrew/bin/nvim",
+  "vscode-neovim.neovimInitVimPaths.osx": "~/.config/nvim/init.lua",
+  // CompositeKeys for special key sequences (not leader keys)
+  "vscode-neovim.compositeKeys": {
+    "jj": {
+      "command": "vscode-neovim.escape"
+    }
+  },
+  "cody.agentic.context.experimentalShell": true,
+  "cody.experimental.tracing": true,
+  "cody.autocomplete.experimental.graphContext": "tsc-mixed",
+  "cody.experimental.minion.anthropicKey": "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",
+  "cody.experimental.commitMessage": true,
+  "cody.internal.unstable": true,
+  "mypy-type-checker.importStrategy": "fromEnvironment",
+  "mypy-type-checker.preferDaemon": true,
+  "sqltools.useNodeRuntime": true,
+  "git.blame.editorDecoration.enabled": true,
+  "git.blame.statusBarItem.enabled": true,
+  "cody.debug.verbose": true,
+  "sqltools.connections": [],
+  "codeium.enableConfig": {
+    "*": true,
+    "gitignore": true
+  },
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "continue.enableTabAutocomplete": false,
+  "codeium.disableSupercomplete": true,
+  "python.languageServer": "None",
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "remote.autoForwardPortsSource": "hybrid",
+  "database-client.autoSync": true,
+  "diffEditor.hideUnchangedRegions.enabled": true,
+  "python.experiments.optInto": [
+    "pythonTestAdapter"
+  ],
+  "[yaml]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "keep",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.defaultColorDecorators": "never",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    }
+  },
+  "explorer.confirmPasteNative": false,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "gitlens.currentLine.enabled": false,
+  "gitlens.hovers.currentLine.over": "line",
+  "windsurf.marketplaceExtensionGalleryServiceURL": "https://marketplace.visualstudio.com/_apis/public/gallery",
+  "windsurf.marketplaceGalleryItemURL": "https://marketplace.visualstudio.com/items",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "pylint.path": [
+    "pylint_django"
+  ],
+  "security.promptForRemoteFileProtocolHandling": false,
+  "vim.gdefault": true,
+}
