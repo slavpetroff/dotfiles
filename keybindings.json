@@ -8,7 +8,7 @@
   {
     "key": "space g f",
     "command": "-workbench.action.navigateForward",
-    "when": "canNavigateForward && !inputFocus"
+    "when": "canNavigateForward"
   },
   {
     "key": "f1",
@@ -110,7 +110,7 @@
     "key": "space c a",
     "test": "",
     "command": "editor.action.codeAction",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
     "key": "shift-k",
@@ -130,12 +130,12 @@
   {
     "key": "space c r",
     "command": "editor.action.rename",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
     "key": "space c s",
     "command": "workbench.action.gotoSymbol",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
     "key": "space w",
@@ -155,17 +155,17 @@
   {
     "key": "space g d",
     "command": "editor.action.revealDefinition",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
     "key": "space g r",
     "command": "editor.action.goToReferences",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
     "key": "space g i",
     "command": "editor.action.goToImplementation",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
     "key": "space s g",
@@ -255,7 +255,7 @@
   {
     "key": "space d t",
     "command": "workbench.action.debug.stop",
-    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && !focusedSessionIsAttached && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && !focusedSessionIsAttached"
   },
   {
     "key": "space d o",
@@ -265,12 +265,12 @@
   {
     "key": "space d b",
     "command": "editor.debug.action.toggleBreakpoint",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
     "key": "space d a",
     "command": "workbench.action.debug.showLoadedScripts",
-    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && debugState == 'stopped' && !inputFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && debugState == 'stopped'"
   },
   {
     "key": "space d c",
@@ -313,10 +313,4 @@
     "command": "testing.reRunLastRun",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
-  // Git
-  {
-    "key": "space g g",
-    "command": "workbench.view.scm",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
-  }
 ]
