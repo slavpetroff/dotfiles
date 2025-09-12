@@ -7,8 +7,8 @@
   },
   {
     "key": "space g f",
-    "command": "-workbench.action.navigateForward",
-    "when": "canNavigateForward"
+    "command": "workbench.action.navigateForward",
+    "when": "canNavigateForward && !inputFocus"
   },
   {
     "key": "f1",
@@ -110,7 +110,7 @@
     "key": "space c a",
     "test": "",
     "command": "editor.action.codeAction",
-    "when": "vim.mode != 'Insert' && editorTextFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "shift-k",
@@ -130,12 +130,12 @@
   {
     "key": "space c r",
     "command": "editor.action.rename",
-    "when": "vim.mode != 'Insert' && editorTextFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space c s",
     "command": "workbench.action.gotoSymbol",
-    "when": "vim.mode != 'Insert' && editorTextFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space w",
@@ -149,23 +149,23 @@
   },
   {
     "command": "workbench.action.showCommands",
-    "key": "shift shift",
+    "key": "space space",
     "when": "(vim.mode == 'Normal' || vim.mode == 'Visual' || vim.mode == 'VisualLine') && (editorTextFocus || !inputFocus)"
   },
   {
     "key": "space g d",
     "command": "editor.action.revealDefinition",
-    "when": "vim.mode != 'Insert' && editorTextFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space g r",
     "command": "editor.action.goToReferences",
-    "when": "vim.mode != 'Insert' && editorTextFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space g i",
     "command": "editor.action.goToImplementation",
-    "when": "vim.mode != 'Insert' && editorTextFocus"
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
   {
     "key": "space s g",
@@ -246,38 +246,7 @@
     "command": "list.toggleExpand",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && explorerResourceIsFolder && !inputFocus"
   },
-  // Debug
-  {
-    "key": "space d a",
-    "command": "workbench.action.debug.selectandstart",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && debuggersAvailable"
-  },
-  {
-    "key": "space d t",
-    "command": "workbench.action.debug.stop",
-    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && !focusedSessionIsAttached"
-  },
-  {
-    "key": "space d o",
-    "command": "workbench.action.debug.stepOver",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped'"
-  },
-  {
-    "key": "space d b",
-    "command": "editor.debug.action.toggleBreakpoint",
-    "when": "vim.mode != 'Insert' && editorTextFocus"
-  },
-  {
-    "key": "space d a",
-    "command": "workbench.action.debug.showLoadedScripts",
-    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && debugState == 'stopped'"
-  },
-  {
-    "key": "space d c",
-    "command": "workbench.action.debug.continue",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped'"
-  },
-  // Test Explorer shortcuts - REPLACE YOUR EXISTING ONES
+  // Test Explorer shortcuts - Ergonomic with first char pattern
   {
     "key": "space t e",
     "command": "workbench.view.testing.focus",
@@ -312,5 +281,107 @@
     "key": "space t l",
     "command": "testing.reRunLastRun",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
+  },
+  // Debug Explorer shortcuts - Unified with testing pattern
+  {
+    "key": "space d e",
+    "command": "workbench.view.debug",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
+  },
+  {
+    "key": "space d s",
+    "command": "workbench.action.debug.start",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && debuggersAvailable && !inputFocus"
+  },
+  {
+    "key": "space d r",
+    "command": "workbench.action.debug.restart",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && !inputFocus"
+  },
+  {
+    "key": "space d t",
+    "command": "workbench.action.debug.stop",
+    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && !focusedSessionIsAttached && !inputFocus"
+  },
+  {
+    "key": "space d c",
+    "command": "workbench.action.debug.continue",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !inputFocus"
+  },
+  {
+    "key": "space d o",
+    "command": "workbench.action.debug.stepOver",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !inputFocus"
+  },
+  {
+    "key": "space d i",
+    "command": "workbench.action.debug.stepInto",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !inputFocus"
+  },
+  {
+    "key": "space d u",
+    "command": "workbench.action.debug.stepOut",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !inputFocus"
+  },
+  {
+    "key": "space d b",
+    "command": "editor.debug.action.toggleInlineBreakpoint",
+    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
+  },
+  // Git SCM Panel shortcuts - Single keys when focused on files (like file explorer)or SCM panel
+  {
+    "key": "space g e",
+    "command": "workbench.view.scm",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
+  },
+  {
+    "key": "a",
+    "command": "git.stageAll",
+    "when": "sideBarFocus && activeViewlet == 'workbench.view.scm' && !inputFocus"
+  },
+  {
+    "key": "u",
+    "command": "git.unstageAll",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  {
+    "key": "d",
+    "command": "git.openChange",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  {
+    "key": "r",
+    "command": "git.revertSelectedRanges",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  {
+    "key": "enter",
+    "command": "git.openFile",
+    "when": "workbench.scm.focus && scmProvider == 'git' && !inputFocus"
+  },
+  {
+    "key": "c",
+    "command": "git.commit",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  {
+    "key": "shift+c",
+    "command": "git.cleanAll",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  {
+    "key": "p",
+    "command": "git.push",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  {
+    "key": "f",
+    "command": "git.fetch",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  {
+    "key": "s",
+    "command": "git.sync",
+    "when": "focusedView == 'workbench.scm' && !inputFocus"
   },
 ]
