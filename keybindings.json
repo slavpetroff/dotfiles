@@ -108,7 +108,6 @@
   // Coding
   {
     "key": "space c a",
-    "test": "",
     "command": "editor.action.codeAction",
     "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus"
   },
