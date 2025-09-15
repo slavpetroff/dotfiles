@@ -1,38 +1,38 @@
 [
   // Navigation
   {
-    "key": "h",
     "command": "editor.action.scrollLeftHover",
+    "key": "h",
     "when": "editorHoverFocused"
   },
   {
-    "key": "j",
     "command": "editor.action.scrollDownHover",
+    "key": "j",
     "when": "editorHoverFocused"
   },
   {
-    "key": "k",
     "command": "editor.action.scrollUpHover",
+    "key": "k",
     "when": "editorHoverFocused"
   },
   {
-    "key": "l",
     "command": "editor.action.scrollRightHover",
+    "key": "l",
     "when": "editorHoverFocused"
   },
   {
-    "key": "space g b",
     "command": "workbench.action.navigateBack",
-    "when": "canNavigateBack && !inputFocus && !windsurf.cascadePanel.focused"
+    "key": "space g b",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused && canNavigateBack"
   },
   {
-    "key": "space g f",
     "command": "workbench.action.navigateForward",
-    "when": "canNavigateForward && !inputFocus && !windsurf.cascadePanel.focused"
+    "key": "space g f",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused && canNavigateForward"
   },
   {
-    "key": "f1",
-    "command": "workbench.action.terminal.toggleTerminal"
+    "command": "workbench.action.terminal.toggleTerminal",
+    "key": "f1"
   },
   {
     // window navigation with ctrl + h, j, k, l
@@ -84,324 +84,324 @@
     "when": "windsurf.cascadePanel.focused && sideBarFocus && !filesExplorerFocus && !searchViewletFocus"
   },
   {
-    "key": "space ,",
     "command": "workbench.action.showAllEditors",
+    "key": "space ,",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space e",
-    "command": "runCommands",
     "args": {
       "commands": [
         "workbench.action.toggleSidebarVisibility",
         "workbench.files.action.focusFilesExplorer"
       ]
     },
+    "command": "runCommands",
+    "key": "space e",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !sideBarFocus && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space e",
-    "command": "runCommands",
     "args": {
       "commands": [
         "workbench.action.toggleSidebarVisibility",
         "workbench.action.focusActiveEditorGroup"
       ]
     },
+    "command": "runCommands",
+    "key": "space e",
     "when": "sideBarFocus && !inputFocus"
   },
   {
+    "command": "workbench.action.toggleSidebarVisibility",
     "key": "space e",
-    "when": "vim.mode != 'Insert' && editorTextFocus && foldersViewVisible && !inputFocus && !windsurf.cascadePanel.focused",
-    "command": "workbench.action.toggleSidebarVisibility"
+    "when": "vim.mode != 'Insert' && editorTextFocus && foldersViewVisible && !inputFocus && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space h",
     "command": "workbench.action.splitEditor",
+    "key": "space h",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space v",
     "command": "workbench.action.splitEditorDown",
+    "key": "space v",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   // Coding
   {
-    "key": "space c a",
     "command": "editor.action.codeAction",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !windsurf.cascadePanel.focused"
+    "key": "space c a",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused "
   },
   {
-    "key": "shift-k",
     "command": "editor.action.moveLinesUpAction",
-    "when": "vim.mode == 'VisualLine' && editorTextFocus"
-  },
-  {
-    "key": "shift-j",
-    "command": "editor.action.moveLinesDownAction",
-    "when": "vim.mode == 'VisualLine' && editorTextFocus"
-  },
-  {
     "key": "shift-k",
+    "when": "vim.mode == 'VisualLine' && editorTextFocus"
+  },
+  {
+    "command": "editor.action.moveLinesDownAction",
+    "key": "shift-j",
+    "when": "vim.mode == 'VisualLine' && editorTextFocus"
+  },
+  {
     "command": "editor.action.showHover",
+    "key": "shift-k",
     "when": "vim.mode != 'Insert' && editorTextFocus"
   },
   {
-    "key": "space c r",
     "command": "editor.action.rename",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !windsurf.cascadePanel.focused"
-  },
-  {
-    "key": "space c s",
-    "command": "workbench.action.gotoSymbol",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !windsurf.cascadePanel.focused"
-  },
-  {
-    "key": "space w",
-    "command": "workbench.action.closeActiveEditor",
+    "key": "space c r",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space shift+w",
+    "command": "workbench.action.gotoSymbol",
+    "key": "space c s",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
+    "command": "workbench.action.closeActiveEditor",
+    "key": "space w",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
     "command": "workbench.action.closeOtherEditors",
-    "when": "(vim.mode != 'Insert' && editorTextFocus) || (!inputFocus && !terminalFocus) && !windsurf.cascadePanel.focused"
+    "key": "space shift+w",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
     "command": "workbench.action.showCommands",
     "key": "space space",
-    "when": "(vim.mode == 'Normal' || vim.mode == 'Visual' || vim.mode == 'VisualLine') && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
-  },
-  {
-    "key": "space g d",
-    "command": "editor.action.revealDefinition",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !windsurf.cascadePanel.focused"
-  },
-  {
-    "key": "space g r",
-    "command": "editor.action.goToReferences",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !windsurf.cascadePanel.focused"
-  },
-  {
-    "key": "space g i",
-    "command": "editor.action.goToImplementation",
-    "when": "vim.mode != 'Insert' && editorTextFocus && !inputFocus && !windsurf.cascadePanel.focused"
-  },
-  {
-    "key": "space s g",
-    "command": "workbench.action.findInFiles",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space g g",
-    "command": "runCommands",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused",
+    "command": "editor.action.revealDefinition",
+    "key": "space g d",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
+    "command": "editor.action.goToReferences",
+    "key": "space g r",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
+    "command": "editor.action.goToImplementation",
+    "key": "space g i",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
+    "command": "workbench.action.findInFiles",
+    "key": "space s g",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
     "args": {
       "commands": [
         "workbench.view.scm",
         "workbench.scm.focus"
       ]
-    }
+    },
+    "command": "runCommands",
+    "key": "space g g",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "ctrl-n",
     "command": "editor.action.addSelectionToNextFindMatch",
+    "key": "ctrl-n",
     "when": "(vim.mode != 'Insert' || vim.mode == 'Visual') && (editorTextFocus || !inputFocus)"
   },
   // File Explorer
   {
-    "key": "r",
     "command": "renameFile",
+    "key": "r",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "c",
     "command": "filesExplorer.copy",
+    "key": "c",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "p",
     "command": "filesExplorer.paste",
+    "key": "p",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "x",
     "command": "filesExplorer.cut",
+    "key": "x",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "d",
     "command": "deleteFile",
+    "key": "d",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "a",
     "command": "explorer.newFile",
+    "key": "a",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "s",
     "command": "explorer.openToSide",
+    "key": "s",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "shift-s",
-    "command": "runCommands",
-    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus",
     "args": {
       "commands": [
         "workbench.action.splitEditorDown",
         "explorer.openAndPassFocus",
         "workbench.action.closeOtherEditors"
       ]
-    }
+    },
+    "command": "runCommands",
+    "key": "shift-s",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
   },
   {
-    "key": "enter",
     "command": "explorer.openAndPassFocus",
+    "key": "enter",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceIsFolder && !inputFocus"
   },
   {
-    "key": "enter",
     "command": "list.toggleExpand",
+    "key": "enter",
     "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && explorerResourceIsFolder && !inputFocus"
   },
   // Test Explorer shortcuts - Ergonomic with first char pattern
   {
-    "key": "space t e",
     "command": "workbench.view.testing.focus",
+    "key": "space t e",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space t r",
     "command": "testing.runAll",
+    "key": "space t r",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space t f",
     "command": "testing.runCurrentFile",
+    "key": "space t f",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space t c",
     "command": "testing.runAtCursor",
+    "key": "space t c",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space t s",
     "command": "testing.cancelRun",
+    "key": "space t s",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space t d",
     "command": "testing.debugAtCursor",
+    "key": "space t d",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   // Debug Explorer shortcuts - Unified with testing pattern
   {
-    "key": "space d e",
     "command": "workbench.action.debug.selectandstart",
-    "when": "vim.mode == 'Normal' && (editorTextFocus || !inputFocus) && debuggersAvailable && !windsurf.cascadePanel.focused"
+    "key": "space d e",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && debuggersAvailable && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space d s",
     "command": "workbench.action.debug.stop",
-    "when": "vim.mode == 'Normal' && editorTextFocus && inDebugMode && !focusedSessionIsAttached && !windsurf.cascadePanel.focused"
+    "key": "space d s",
+    "when": "vim.mode != 'Insert' && editorTextFocus && inDebugMode && !focusedSessionIsAttached && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space d o",
     "command": "workbench.action.debug.stepOver",
-    "when": "vim.mode == 'Normal' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !windsurf.cascadePanel.focused"
+    "key": "space d o",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "space d b",
     "command": "editor.debug.action.toggleBreakpoint",
-    "when": "vim.mode == 'Normal' && editorTextFocus && !windsurf.cascadePanel.focused"
-  },
-  {
-    "key": "space d c",
-    "command": "workbench.action.debug.continue",
-    "when": "vim.mode == 'Normal' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !windsurf.cascadePanel.focused"
-  },
-  // Git SCM Panel shortcuts - Single keys when focused on files (like file explorer)or SCM panel
-  {
-    "key": "space g e",
-    "command": "workbench.view.scm",
+    "key": "space d b",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "a",
+    "command": "workbench.action.debug.continue",
+    "key": "space d c",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && inDebugMode && debugState == 'stopped' && !windsurf.cascadePanel.focused"
+  },
+  // Git SCM Panel shortcuts - Single keys when focused on files (like file explorer)or SCM panel
+  {
+    "command": "workbench.view.scm",
+    "key": "space g e",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
     "command": "git.stage",
+    "key": "a",
     "when": "focusedView == 'workbench.scm' && view.workbench.scm.visible && !inputFocus"
   },
   {
-    "key": "u",
     "command": "git.unstage",
+    "key": "u",
     "when": "focusedView == 'workbench.scm' && view.workbench.scm.visible && !inputFocus"
   },
   {
-    "key": "d",
     "command": "git.openChange",
+    "key": "d",
     "when": "focusedView == 'workbench.scm' && view.workbench.scm.visible && !inputFocus"
   },
   {
-    "key": "r",
     "command": "git.clean",
+    "key": "r",
     "when": "focusedView == 'workbench.scm' && !inputFocus"
   },
   {
-    "key": "enter",
     "command": "git.openFile",
+    "key": "enter",
     "when": "workbench.scm.focus && scmProvider == 'git' && !inputFocus"
   },
   {
-    "key": "c",
     "command": "git.commit",
+    "key": "c",
     "when": "focusedView == 'workbench.scm' && !inputFocus"
   },
   {
-    "key": "shift+r",
     "command": "git.cleanAll",
+    "key": "shift+r",
     "when": "focusedView == 'workbench.scm' && !inputFocus"
   },
   {
-    "key": "p",
     "command": "git.push",
+    "key": "p",
     "when": "focusedView == 'workbench.scm' && !inputFocus"
   },
   {
-    "key": "f",
     "command": "git.fetch",
+    "key": "f",
     "when": "focusedView == 'workbench.scm' && !inputFocus"
   },
   {
-    "key": "s",
     "command": "git.sync",
+    "key": "s",
     "when": "focusedView == 'workbench.scm' && !inputFocus"
   },
   // Cascade
   {
-    "key": "f3",
     "command": "windsurf.prioritized.chat.open",
+    "key": "f3",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
   {
-    "key": "escape",
     "command": "extension.vim_escape",
+    "key": "escape",
     "when": "editorTextFocus && vim.active && !inDebugRepl && !parameterHintsVisible && !suggestWidgetVisible"
   },
   {
-    "key": "shift+h",
     "command": "workbench.action.previousEditor",
+    "key": "shift+h",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "shift+l",
     "command": "workbench.action.nextEditor",
+    "key": "shift+l",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
   {
-    "key": "shift+q",
     "command": "workbench.action.closeActiveEditor",
+    "key": "shift+q",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
 ]
