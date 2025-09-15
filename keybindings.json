@@ -1,6 +1,26 @@
 [
   // Navigation
   {
+    "key": "h",
+    "command": "editor.action.scrollLeftHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "j",
+    "command": "editor.action.scrollDownHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "k",
+    "command": "editor.action.scrollUpHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "l",
+    "command": "editor.action.scrollRightHover",
+    "when": "editorHoverFocused"
+  },
+  {
     "key": "space g b",
     "command": "workbench.action.navigateBack",
     "when": "canNavigateBack && !inputFocus && !windsurf.cascadePanel.focused"
@@ -61,7 +81,7 @@
   {
     "command": "workbench.panel.chat.view.copilot.focus",
     "key": "ctrl+j",
-    "when": "workbench.panel.chat.view.copilot.active && sideBarFocus && !filesExplorerFocus && !searchViewletFocus"
+    "when": "windsurf.cascadePanel.focused && sideBarFocus && !filesExplorerFocus && !searchViewletFocus"
   },
   {
     "key": "space ,",
@@ -360,8 +380,28 @@
   },
   // Cascade
   {
-    "key": "space c e",
+    "key": "f3",
     "command": "windsurf.prioritized.chat.open",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
+  },
+  {
+    "key": "escape",
+    "command": "extension.vim_escape",
+    "when": "editorTextFocus && vim.active && !inDebugRepl && !parameterHintsVisible && !suggestWidgetVisible"
+  },
+  {
+    "key": "shift+h",
+    "command": "workbench.action.previousEditor",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
+    "key": "shift+l",
+    "command": "workbench.action.nextEditor",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
+  },
+  {
+    "key": "shift+q",
+    "command": "workbench.action.closeActiveEditor",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
 ]

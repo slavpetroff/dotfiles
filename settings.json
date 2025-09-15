@@ -1,6 +1,7 @@
 {
   "workbench.iconTheme": "moxer-icons",
   "editor.lineHeight": 24,
+  "editor.cursorSurroundingLines": 10,
   "window.zoomLevel": 1.5,
   "explorer.decorations.badges": false,
   "[jsonc]": {
@@ -8,7 +9,7 @@
   },
   // Vim
   "vim.overrideCopy": false,
-  "vim.useSystemClipboard": false,
+  "vim.useSystemClipboard": true,
   "vim.useCtrlKeys": true,
   "vim.visualstar": true,
   "vim.hlsearch": true,
@@ -18,20 +19,13 @@
     "<C-f>": false
   },
   "vim.enableNeovim": false,
-  "vim.disableExtensionIn": [
-    "terminal",
-    "chatInput",
-    "search",
-    "findWidget",
-    "quickOpen"
-  ],
-  // Old vim extension settings removed - now using vscode-neovim
   // Editor
   "editor.minimap.enabled": false,
   "editor.lineNumbers": "relative",
   "editor.multiCursorModifier": "ctrl",
   "editor.formatOnSave": true,
   "editor.fontSize": 16,
+  "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
   "editor.fontLigatures": true,
   "editor.cursorStyle": "line",
   "editor.cursorBlinking": "smooth",
@@ -55,7 +49,7 @@
   "terminal.integrated.defaultProfile.osx": "zsh",
   // "terminal.external.osxExec": "iTerm.app",
   //"terminal.integrated.fontFamily": "'FiraMono Nerd Font Mono'",
-  "terminal.integrated.fontFamily": "Hack Nerd Font Mono",
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font Mono",
   "terminal.integrated.fontWeightBold": "normal",
   "explorer.confirmDelete": false,
   "terminal.explorerKind": "external",
@@ -397,4 +391,5 @@
   ],
   "security.promptForRemoteFileProtocolHandling": false,
   "vim.gdefault": true,
+  "find-it-faster.findWithinFiles.fuzzRipgrepQuery": true,
 }
