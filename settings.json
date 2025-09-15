@@ -337,7 +337,6 @@
   "cody.agentic.context.experimentalShell": true,
   "cody.experimental.tracing": true,
   "cody.autocomplete.experimental.graphContext": "tsc-mixed",
-  "cody.experimental.minion.anthropicKey": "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",
   "cody.experimental.commitMessage": true,
   "cody.internal.unstable": true,
   "mypy-type-checker.importStrategy": "fromEnvironment",
