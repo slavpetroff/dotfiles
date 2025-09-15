@@ -276,11 +276,6 @@
     "command": "testing.debugAtCursor",
     "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
   },
-  {
-    "key": "space t l",
-    "command": "testing.reRunLastRun",
-    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus)"
-  },
   // Debug Explorer shortcuts - Unified with testing pattern
   {
     "key": "space d e",
@@ -362,5 +357,11 @@
     "key": "s",
     "command": "git.sync",
     "when": "focusedView == 'workbench.scm' && !inputFocus"
+  },
+  // Cascade
+  {
+    "key": "space c e",
+    "command": "windsurf.prioritized.chat.open",
+    "when": "vim.mode != 'Insert' && (editorTextFocus || !inputFocus) && !windsurf.cascadePanel.focused"
   },
 ]
