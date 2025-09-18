@@ -112,7 +112,7 @@
             "s": "project_panel::OpenSplitVertical", // Open to side
             "shift-s": "project_panel::OpenSplitHorizontal", // Open in horizontal split
             "enter": "project_panel::Open", // Open file/folder
-            "space e": "project_panel::ToggleFocus", // Toggle and focus file explorer
+            "space e": "workspace::ToggleLeftDock", // Toggle and focus file explorer
             "escape": "editor::ToggleFocus" // Return to editor
         }
     },
