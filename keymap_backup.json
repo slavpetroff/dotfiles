@@ -1,0 +1,150 @@
+// Zed keymap - Corrected version
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+    // General workspace keybindings
+    {
+        "context": "Workspace",
+        "bindings": {
+            "f1": "terminal_panel::Toggle" // Terminal toggle
+        }
+    },
+    // Pane navigation (ctrl+hjkl) - works in Dock, Terminal, and Editor
+    {
+        "context": "Dock || Terminal || Editor",
+        "bindings": {
+            "ctrl-h": "workspace::ActivatePaneLeft",
+            "ctrl-l": "workspace::ActivatePaneRight",
+            "ctrl-k": "workspace::ActivatePaneUp",
+            "ctrl-j": "workspace::ActivatePaneDown"
+        }
+    },
+    // Vim mode keybindings - prevents space from triggering in inputs
+    {
+        "context": "VimControl && !menu",
+        "bindings": {
+            "space space": "command_palette::Toggle", // Show commands
+            "space g b": "pane::GoBack", // Navigate back
+            "space g f": "pane::GoForward", // Navigate forward
+            "space ,": "tab_switcher::Toggle", // Show all editors (tab switcher)
+            "space e": "workspace::ToggleLeftDock", // Toggle sidebar/file explorer
+            "space h": "pane::SplitRight", // Split editor horizontally
+            "space v": "pane::SplitDown", // Split editor vertically
+            "space c a": "editor::ToggleCodeActions", // Code action
+            "space c r": "editor::Rename", // Rename
+            "space p s": "project_symbols::Toggle", // Go to symbol in project
+            "space w": "pane::CloseActiveItem", // Close active editor
+            "space shift-w": "pane::CloseOtherItems", // Close other editors
+            "space g d": "editor::GoToDefinition", // Go to definition
+            "space g r": "editor::FindAllReferences", // Go to references
+            "space g i": "editor::GoToImplementation", // Go to implementation
+            "space s g": "project_search::ToggleFocus", // Find in files
+            "space g g": "git_panel::ToggleFocus", // Toggle git panel
+            "space a i": "workspace::ToggleRightDock", // Toggle AI panel
+            // Test and debug shortcuts
+            "space t e": "outline::Toggle", // Show outline (closest to test explorer)
+            "space t r": "task::Spawn", // Run task (closest to run all tests)
+            "space t f": "task::Rerun", // Rerun task (closest to run tests in file)
+            "space t c": "task::Spawn", // Spawn task at cursor
+            "space d e": "debugger::Start", // Show debug panel
+            "space d s": "debugger::Stop", // Stop debugger
+            "space d r": "debugger::Restart", // Restart debugger
+            "space d o": "debugger::StepOver", // Step over
+            "space d b": "editor::ToggleBreakpoint", // Toggle breakpoint
+            "space d c": "debugger::Continue" // Continue debugger
+        }
+    },
+    // Normal mode specific bindings
+    {
+        "context": "Editor && vim_mode == normal",
+        "bindings": {
+            "shift-h": "pane::ActivatePreviousItem", // Previous editor
+            "shift-l": "pane::ActivateNextItem", // Next editor
+            "shift-q": "pane::CloseActiveItem" // Close active editor
+        }
+    },
+    // Visual line mode keybindings
+    {
+        "context": "Editor && vim_mode == visual_line",
+        "bindings": {
+            "shift-k": "editor::MoveLineUp", // Move lines up
+            "shift-j": "editor::MoveLineDown" // Move lines down
+        }
+    },
+    // Editor keybindings for vim insert mode
+    {
+        "context": "Editor && vim_mode == insert",
+        "bindings": {
+            "ctrl-j": "editor::NewlineBelow" // Open new line in insert mode
+        }
+    },
+    // Search panel keybindings
+    {
+        "context": "ProjectSearchView",
+        "bindings": {
+            "ctrl-k": "project_search::ToggleFocus", // Move focus back to search input
+            "ctrl-j": "project_search::ToggleFocus", // Focus search results
+            "space s g": "workspace::ToggleRightDock", // Toggle search panel
+            "escape": "editor::ToggleFocus" // Return to editor
+        }
+    },
+    // Multi-cursor keybinding
+    {
+        "context": "Editor && (vim_mode == normal || vim_mode == visual)",
+        "bindings": {
+            "ctrl-n": "editor::SelectNext" // Add selection to next find match
+        }
+    },
+    // File explorer keybindings
+    {
+        "context": "ProjectPanel && !editing",
+        "bindings": {
+            "h": "project_panel::CollapseSelectedEntry", // Collapse folder/go up
+            "j": "menu::SelectNext", // Move down
+            "k": "menu::SelectPrev", // Move up
+            "l": "project_panel::ExpandSelectedEntry", // Expand folder/enter
+            "r": "project_panel::Rename", // Rename file
+            "c": "project_panel::Copy", // Copy file
+            "p": "project_panel::Paste", // Paste file
+            "x": "project_panel::Cut", // Cut file
+            "d": "project_panel::Delete", // Delete file
+            "a": "project_panel::NewFile", // New file
+            "s": "project_panel::OpenSplitVertical", // Open to side
+            "shift-s": "project_panel::OpenSplitHorizontal", // Open in horizontal split
+            "enter": "project_panel::Open", // Open file/folder
+            "space e": "workspace::ToggleLeftDock", // Toggle sidebar/file explorer
+            "escape": "editor::ToggleFocus" // Return to editor
+        }
+    },
+    // Git panel keybindings
+    {
+        "context": "GitPanel && !editing",
+        "bindings": {
+            "a": "git::StageFile", // Stage changes
+            "u": "git::UnstageFile", // Unstage changes
+            "d": "git::Diff", // Show diff
+            "r": "git::Restore", // Restore/discard changes
+            "enter": "git::OpenModifiedFiles", // Open file
+            "space g g": "workspace::ToggleLeftDock", // Toggle git panel
+            "escape": "editor::ToggleFocus", // Return to editor
+            "c": "git::Commit", // Commit
+            "shift-r": "git::RestoreTrackedFiles", // Discard all changes
+            "p": "git::Push", // Push
+            "f": "git::Fetch", // Fetch
+            "l": "git::Pull" // Pull (sync)
+        }
+    },
+    // AI/Assistant panel keybindings
+    {
+        "context": "AssistantPanel && !editing",
+        "bindings": {
+            "f3": "agent::ToggleFocus", // Toggle AI panel
+            "space a i": "workspace::ToggleRightDock", // Toggle AI panel
+            "escape": "editor::ToggleFocus" // Return to editor
+        }
+    }
+]

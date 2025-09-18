@@ -1,0 +1,165 @@
+{
+    "git_panel": {
+        "sort_by_path": true
+    },
+    "agent": {
+        "default_model": {
+            "provider": "lmstudio",
+            "model": "qwen/qwen3-next-80b"
+        },
+        "use_modifier_to_send": true
+    },
+    "context_servers": {
+        "mcp-server-context7": {
+            "source": "extension",
+            "enabled": true,
+            "settings": {
+                "context7_api_key": ""
+            }
+        }
+    },
+    "icon_theme": "Catppuccin Mocha",
+    "base_keymap": "VSCode",
+    "vim_mode": true,
+    "ui_font_size": 21,
+    "ui_font_family": "JetBrainsMono Nerd Font Mono",
+    "buffer_font_size": 19,
+    "buffer_font_features": {
+        "liga": true
+    },
+    "buffer_line_height": {
+        "custom": 2
+    },
+    "wrap_guides": [
+        79,
+        120
+    ],
+    "tab_size": 4,
+    "soft_wrap": "none",
+    "indent_guides": {
+        "line_width": 5,
+        "enabled": true
+    },
+    "theme": {
+        "mode": "system",
+        "light": "One Light",
+        "dark": "Aura Soft Dark"
+    },
+    "cursor_blink": true,
+    "cursor_shape": "bar",
+    "show_whitespaces": "trailing",
+    "current_line_highlight": "all",
+    "selection_highlight": true,
+    "format_on_save": "language_server",
+    "use_smartcase_search": true,
+    "multi_cursor_modifier": "alt",
+    "minimap": {
+        "show": "never"
+    },
+    "autosave": "on_focus_change",
+    "remove_trailing_whitespace_on_save": true,
+    "ensure_final_newline_on_save": true,
+    "file_scan_exclusions": [
+        "**/.git",
+        "**/.svn",
+        "**/.hg",
+        "**/CVS",
+        "**/.DS_Store",
+        ".vscode",
+        "**/*.pyc"
+    ],
+    "terminal": {
+        "font_size": 17,
+        "font_family": "JetBrainsMono Nerd Font Mono",
+        "blinking": "on",
+        "shell": "system"
+    },
+    "languages": {
+        "JavaScript": {
+            "format_on_save": "on",
+            "formatter": "prettier"
+        },
+        "Python": {
+            "language_servers": [
+                "ruff",
+                "pyright"
+            ],
+            "format_on_save": "on",
+            "formatter": [
+                {
+                    "code_actions": {
+                        "source.organizeImports.ruff": true,
+                        "source.fixAll.ruff": true
+                    }
+                },
+                {
+                    "language_server": {
+                        "name": "ruff"
+                    }
+                }
+            ]
+        }
+    },
+    // Language server configurations
+    "lsp": {
+        "ruff": {
+            "initialization_options": {
+                "settings": {
+                    "args": [
+                        "--config",
+                        "pyproject.toml"
+                    ]
+                }
+            },
+            "binary": {
+                "path": ".venv/bin/ruff",
+                "arguments": [
+                    "server"
+                ]
+            },
+            "settings": {
+                // Enable auto-fixing on save
+                "codeAction": {
+                    "fixAll": {
+                        "enable": true
+                    },
+                    "organizeImports": {
+                        "enable": true
+                    }
+                },
+                // Enable all Ruff rules for comprehensive linting
+                "lint": {
+                    "enable": true,
+                    "args": [
+                        "--show-fixes",
+                    ]
+                },
+                // Enable formatting
+                "format": {
+                    "enable": true
+                }
+            }
+        },
+        "pyright": {
+            "settings": {
+                "python": {
+                    "pythonPath": ".venv/bin/python"
+                }
+            }
+        }
+    },
+    // General editor settings for Python development
+    "inlay_hints": {
+        "enabled": true,
+        "show_type_hints": true,
+        "show_parameter_hints": true
+    },
+    // File associations
+    "file_types": {
+        "Python": [
+            "py",
+            "pyi",
+            "pyw"
+        ]
+    }
+}
