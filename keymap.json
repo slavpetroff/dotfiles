@@ -58,13 +58,20 @@
             "space d c": "debugger::Continue" // Continue debugger
         }
     },
+    {
+        "context": "(VimControl && !menu)",
+        "bindings": {
+            "enter": "editor::OpenExcerpts" // Enter to go to the file on search reference
+        }
+    },
     // Normal mode specific bindings
     {
         "context": "Editor && vim_mode == normal",
         "bindings": {
             "shift-h": "pane::ActivatePreviousItem", // Previous editor
             "shift-l": "pane::ActivateNextItem", // Next editor
-            "shift-q": "pane::CloseActiveItem" // Close active editor
+            "shift-q": "pane::CloseActiveItem", // Close active editor
+            "ctrl ctrl": "file_finder::Toggle" //Toggle search files
         }
     },
     // Visual line mode keybindings

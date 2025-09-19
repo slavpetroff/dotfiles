@@ -1,0 +1,317 @@
+{
+    "git_panel": {
+        "sort_by_path": true
+    },
+    // Custom MCP servers
+    "agent": {
+        "always_allow_tool_actions": true,
+        "profiles": {
+            "write": {
+                "name": "Write",
+                "tools": {
+                    "copy_path": true,
+                    "create_directory": true,
+                    "delete_path": true,
+                    "diagnostics": true,
+                    "edit_file": true,
+                    "fetch": true,
+                    "list_directory": true,
+                    "project_notifications": true,
+                    "move_path": true,
+                    "now": true,
+                    "find_path": true,
+                    "read_file": true,
+                    "grep": true,
+                    "terminal": true,
+                    "thinking": true,
+                    "web_search": true,
+                    "open": true
+                },
+                "enable_all_context_servers": true,
+                "context_servers": {}
+            }
+        },
+        "default_model": {
+            "provider": "lmstudio",
+            "model": "qwen/qwen3-next-80b"
+        },
+        "use_modifier_to_send": true
+    },
+    "context_servers": {
+        "mcp-server-context7": {
+            "source": "extension",
+            "enabled": true,
+            "settings": {
+                "context7_api_key": ""
+            }
+        },
+        "DuckDuck": {
+            "source": "custom",
+            "command": "npx",
+            "enabled": true,
+            "args": [
+                "-y",
+                "@smithery/cli install @nickclyde/duckduckgo-mcp-server"
+            ]
+        },
+        "memory": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "mcp-knowledge-graph",
+                "--memory-path",
+                "/Users/slavpetroff/.aim"
+            ],
+            "autoapprove": [
+                "aim_create_entities",
+                "aim_create_relations",
+                "aim_add_observations",
+                "aim_search_nodes",
+                "aim_read_graph",
+                "aim_open_nodes",
+                "aim_list_databases"
+            ]
+        }
+    },
+    "icon_theme": "Catppuccin Mocha",
+    "base_keymap": "VSCode",
+    "vim_mode": true,
+    "ui_font_size": 21,
+    "ui_font_family": "JetBrainsMono Nerd Font Mono",
+    "buffer_font_size": 20,
+    "buffer_font_features": {
+        "liga": true
+    },
+    "buffer_line_height": {
+        "custom": 2
+    },
+    "wrap_guides": [
+        79,
+        120
+    ],
+    "tab_size": 4,
+    "soft_wrap": "none",
+    "theme": {
+        "mode": "system",
+        "light": "One Light",
+        "dark": "Dracula"
+    },
+    "cursor_blink": true,
+    "cursor_shape": "bar",
+    "show_whitespaces": "trailing",
+    "current_line_highlight": "all",
+    "selection_highlight": true,
+    "format_on_save": "language_server",
+    "use_smartcase_search": true,
+    "multi_cursor_modifier": "alt",
+    "minimap": {
+        "show": "never"
+    },
+    "autosave": "on_focus_change",
+    "remove_trailing_whitespace_on_save": true,
+    "ensure_final_newline_on_save": true,
+    "file_scan_exclusions": [
+        "**/.git",
+        "**/.svn",
+        "**/.hg",
+        "**/CVS",
+        "**/.DS_Store",
+        ".vscode",
+        "**/*.pyc"
+    ],
+    "terminal": {
+        "font_size": 17,
+        "font_family": "JetBrainsMono Nerd Font Mono",
+        "blinking": "on",
+        "shell": "system"
+    },
+    "languages": {
+        "JavaScript": {
+            "format_on_save": "on",
+            "formatter": "prettier"
+        },
+        "Python": {
+            "language_servers": [
+                "pylsp",
+                "ruff",
+                "!pyright",
+                "..."
+            ],
+            "format_on_save": "on",
+            "formatter": [
+                {
+                    "code_actions": {
+                        "source.organizeImports.ruff": true,
+                        "source.fixAll.ruff": true
+                    }
+                },
+                {
+                    "language_server": {
+                        "name": "ruff"
+                    }
+                }
+            ]
+        }
+    },
+    // Language server configurations
+    "lsp": {
+        "pylsp": {
+            "settings": {
+                "plugins": {
+                    // disable plugins superseded by ruff
+                    "autopep8": {
+                        "enabled": false
+                    },
+                    "black": {
+                        "enabled": false
+                    },
+                    "flake8": {
+                        "enabled": false
+                    },
+                    "isort": {
+                        "enabled": false
+                    },
+                    "mccabe": {
+                        "enabled": false
+                    },
+                    "pycodestyle": {
+                        "enabled": false
+                    },
+                    "pydocstyle": {
+                        "enabled": false
+                    },
+                    "pyflakes": {
+                        "enabled": false
+                    },
+                    "pylint": {
+                        "enabled": false
+                    },
+                    "yapf": {
+                        "enabled": false
+                    },
+                    // keep the others
+                    "pylsp_mypy": {
+                        "enabled": true
+                    },
+                    "jedi": {
+                        "enabled": true
+                    },
+                    "rope": {
+                        "enabled": true
+                    },
+                    "rope_autoimport": {
+                        "enabled": true
+                    },
+                    "rope_completion": {
+                        "enabled": true
+                    },
+                    // disable pylsp ruff in favor of `ruff server`
+                    "ruff": {
+                        "enabled": false
+                    }
+                }
+            }
+        },
+        "ruff": {
+            "initialization_options": {
+                "settings": {
+                    "configurationPreference": "filesystemFirst",
+                    "configuration": {
+                        "format": {
+                            "quote-style": "double",
+                            "skip-magic-trailing-comma": false
+                        }
+                    },
+                    "codeAction": {
+                        "disableRuleComment": {
+                            "enable": false
+                        },
+                        "fixViolation": {
+                            "enable": true
+                        }
+                    },
+                    "lint": {
+                        "select": [
+                            "E4",
+                            "E7",
+                            "E9",
+                            "F"
+                        ],
+                        "extendSelect": [
+                            "I"
+                        ],
+                        "enable": true
+                    },
+                    "format": {
+                        "preview": true
+                    },
+                    "fixAll": true,
+                    "organizeImports": true,
+                    "showSyntaxErrors": true,
+                    "lineLength": 100
+                },
+                "args": [
+                    "--config",
+                    "pyproject.toml"
+                ]
+            },
+            "binary": {
+                "path": ".venv/bin/ruff",
+                "arguments": [
+                    "server"
+                ]
+            },
+            "settings": {
+                // Enable auto-fixing on save
+                "codeAction": {
+                    "fixAll": {
+                        "enable": true
+                    },
+                    "organizeImports": {
+                        "enable": true
+                    }
+                },
+                // Enable all Ruff rules for comprehensive linting
+                "lint": {
+                    "enable": true,
+                    "args": [
+                        "--show-fixes"
+                    ]
+                },
+                // Enable formatting
+                "format": {
+                    "enable": true
+                }
+            }
+        },
+        "pyright": {
+            "settings": {
+                "python": {
+                    "pythonPath": ".venv/bin/python"
+                }
+            }
+        }
+    },
+    // General editor settings for Python development
+    "inlay_hints": {
+        "enabled": true,
+        "show_type_hints": true,
+        "show_parameter_hints": true
+    },
+    // File associations
+    "file_types": {
+        "Python": [
+            "py",
+            "pyi",
+            "pyw"
+        ]
+    },
+    // Brackets
+    "indent_guides": {
+        "enabled": true,
+        "line_width": 5,
+        "active_line_width": 5,
+        "coloring": "indent_aware",
+        "background_coloring": "indent_aware",
+    }
+}

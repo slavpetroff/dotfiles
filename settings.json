@@ -2,7 +2,35 @@
     "git_panel": {
         "sort_by_path": true
     },
+    // Custom MCP servers
     "agent": {
+        "always_allow_tool_actions": true,
+        "profiles": {
+            "write": {
+                "name": "Write",
+                "tools": {
+                    "copy_path": true,
+                    "create_directory": true,
+                    "delete_path": true,
+                    "diagnostics": true,
+                    "edit_file": true,
+                    "fetch": true,
+                    "list_directory": true,
+                    "project_notifications": true,
+                    "move_path": true,
+                    "now": true,
+                    "find_path": true,
+                    "read_file": true,
+                    "grep": true,
+                    "terminal": true,
+                    "thinking": true,
+                    "web_search": true,
+                    "open": true
+                },
+                "enable_all_context_servers": true,
+                "context_servers": {}
+            }
+        },
         "default_model": {
             "provider": "lmstudio",
             "model": "qwen/qwen3-next-80b"
@@ -16,6 +44,34 @@
             "settings": {
                 "context7_api_key": ""
             }
+        },
+        "DuckDuck": {
+            "source": "custom",
+            "command": "npx",
+            "enabled": true,
+            "args": [
+                "-y",
+                "@smithery/cli install @nickclyde/duckduckgo-mcp-server"
+            ]
+        },
+        "memory": {
+            "source": "custom",
+            "command": "npx",
+            "args": [
+                "-y",
+                "mcp-knowledge-graph",
+                "--memory-path",
+                "/Users/slavpetroff/.aim"
+            ],
+            "autoapprove": [
+                "aim_create_entities",
+                "aim_create_relations",
+                "aim_add_observations",
+                "aim_search_nodes",
+                "aim_read_graph",
+                "aim_open_nodes",
+                "aim_list_databases"
+            ]
         }
     },
     "icon_theme": "Catppuccin Mocha",
@@ -23,7 +79,7 @@
     "vim_mode": true,
     "ui_font_size": 21,
     "ui_font_family": "JetBrainsMono Nerd Font Mono",
-    "buffer_font_size": 19,
+    "buffer_font_size": 20,
     "buffer_font_features": {
         "liga": true
     },
@@ -36,14 +92,10 @@
     ],
     "tab_size": 4,
     "soft_wrap": "none",
-    "indent_guides": {
-        "line_width": 5,
-        "enabled": true
-    },
     "theme": {
         "mode": "system",
         "light": "One Light",
-        "dark": "Aura Soft Dark"
+        "dark": "Dracula"
     },
     "cursor_blink": true,
     "cursor_shape": "bar",
@@ -81,8 +133,9 @@
         },
         "Python": {
             "language_servers": [
+                "basedpyright",
                 "ruff",
-                "pyright"
+                "..."
             ],
             "format_on_save": "on",
             "formatter": [
@@ -105,11 +158,45 @@
         "ruff": {
             "initialization_options": {
                 "settings": {
-                    "args": [
-                        "--config",
-                        "pyproject.toml"
-                    ]
-                }
+                    "configurationPreference": "filesystemFirst",
+                    "configuration": {
+                        "format": {
+                            "quote-style": "double",
+                            "skip-magic-trailing-comma": false
+                        }
+                    },
+                    "codeAction": {
+                        "disableRuleComment": {
+                            "enable": false
+                        },
+                        "fixViolation": {
+                            "enable": true
+                        }
+                    },
+                    "lint": {
+                        "select": [
+                            "E4",
+                            "E7",
+                            "E9",
+                            "F"
+                        ],
+                        "extendSelect": [
+                            "I"
+                        ],
+                        "enable": true
+                    },
+                    "format": {
+                        "preview": true
+                    },
+                    "fixAll": true,
+                    "organizeImports": true,
+                    "showSyntaxErrors": true,
+                    "lineLength": 88
+                },
+                "args": [
+                    "--config",
+                    "pyproject.toml"
+                ]
             },
             "binary": {
                 "path": ".venv/bin/ruff",
@@ -131,7 +218,7 @@
                 "lint": {
                     "enable": true,
                     "args": [
-                        "--show-fixes",
+                        "--show-fixes"
                     ]
                 },
                 // Enable formatting
@@ -140,10 +227,14 @@
                 }
             }
         },
-        "pyright": {
+        "basedpyright": {
             "settings": {
                 "python": {
                     "pythonPath": ".venv/bin/python"
+                },
+                "basedpyright.analysis": {
+                    "diagnosticMode": "workspace",
+                    "inlayHints.callArgumentNames": false
                 }
             }
         }
@@ -161,5 +252,13 @@
             "pyi",
             "pyw"
         ]
+    },
+    // Brackets
+    "indent_guides": {
+        "enabled": true,
+        "line_width": 5,
+        "active_line_width": 5,
+        "coloring": "indent_aware",
+        "background_coloring": "indent_aware",
     }
 }
