@@ -59,10 +59,10 @@
         }
     },
     {
-        "context": "(VimControl && !menu)",
+        "context": "(VimControl && !menu) && !editing",
         "bindings": {
-            "enter": "editor::OpenExcerpts", // Enter to go to the file on search reference
-            "escape": "pane::CloseActiveItem" // Close active editor
+            "enter": "editor::OpenExcerpts" // Enter to go to the file on search reference
+            //"escape": "pane::CloseActiveItem" // Close active editor
         }
     },
     // Normal mode specific bindings
